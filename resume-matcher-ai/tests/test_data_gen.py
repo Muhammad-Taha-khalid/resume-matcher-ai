@@ -34,3 +34,10 @@ def test_application_timestamps_cover_six_month_window():
     for outcome in dataset["outcomes"]:
         applied_at = outcome["applied_at"]
         assert "2025-01-01" <= applied_at[:10] <= "2025-06-30"
+
+
+def test_shortlisted_values_are_binary():
+    dataset = generate_dataset(seed=42)
+
+    for outcome in dataset["outcomes"]:
+        assert outcome["shortlisted"] in (0, 1)
