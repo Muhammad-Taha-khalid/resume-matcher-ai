@@ -1,0 +1,655 @@
+{
+  "version": "1.0.0",
+  "description": "Canonical skill taxonomy for Resume Matcher AI. Aliases are matched case-insensitively with safe token boundaries.",
+  "skills": {
+    "ai": {
+      "category": "AI/ML",
+      "aliases": [
+        "ai",
+        "artificial intelligence"
+      ]
+    },
+    "airflow": {
+      "category": "Data",
+      "aliases": [
+        "airflow",
+        "apache airflow"
+      ]
+    },
+    "angular": {
+      "category": "Frontend",
+      "aliases": [
+        "angular",
+        "angularjs",
+        "angular.js"
+      ]
+    },
+    "ansible": {
+      "category": "DevOps",
+      "aliases": [
+        "ansible"
+      ]
+    },
+    "apache-spark": {
+      "category": "Data",
+      "aliases": [
+        "apache spark",
+        "spark"
+      ]
+    },
+    "aws": {
+      "category": "Cloud",
+      "aliases": [
+        "aws",
+        "amazon web services"
+      ]
+    },
+    "azure": {
+      "category": "Cloud",
+      "aliases": [
+        "azure",
+        "microsoft azure"
+      ]
+    },
+    "bigquery": {
+      "category": "Data",
+      "aliases": [
+        "bigquery",
+        "big query"
+      ]
+    },
+    "c": {
+      "category": "Systems",
+      "aliases": [
+        "c"
+      ]
+    },
+    "ci-cd": {
+      "category": "DevOps",
+      "aliases": [
+        "ci/cd",
+        "continuous integration",
+        "continuous delivery"
+      ]
+    },
+    "computer-vision": {
+      "category": "AI/ML",
+      "aliases": [
+        "computer vision",
+        "cv"
+      ]
+    },
+    "cpp": {
+      "category": "Systems",
+      "aliases": [
+        "c++",
+        "cpp",
+        "cplusplus"
+      ]
+    },
+    "csharp": {
+      "category": "Backend",
+      "aliases": [
+        "c#",
+        "c sharp",
+        "csharp"
+      ]
+    },
+    "css": {
+      "category": "Frontend",
+      "aliases": [
+        "css",
+        "css3"
+      ]
+    },
+    "databricks": {
+      "category": "Data",
+      "aliases": [
+        "databricks",
+        "data bricks"
+      ]
+    },
+    "dbt": {
+      "category": "Data",
+      "aliases": [
+        "dbt",
+        "data build tool"
+      ]
+    },
+    "deep-learning": {
+      "category": "AI/ML",
+      "aliases": [
+        "deep learning",
+        "dl"
+      ]
+    },
+    "django": {
+      "category": "Backend",
+      "aliases": [
+        "django"
+      ]
+    },
+    "docker": {
+      "category": "DevOps",
+      "aliases": [
+        "docker"
+      ]
+    },
+    "dotnet": {
+      "category": "Backend",
+      "aliases": [
+        ".net",
+        "dotnet",
+        "asp.net",
+        "asp net"
+      ]
+    },
+    "elasticsearch": {
+      "category": "Database",
+      "aliases": [
+        "elasticsearch",
+        "elastic search",
+        "es"
+      ]
+    },
+    "excel": {
+      "category": "Data",
+      "aliases": [
+        "excel",
+        "microsoft excel"
+      ]
+    },
+    "express": {
+      "category": "Backend",
+      "aliases": [
+        "express",
+        "express.js",
+        "expressjs"
+      ]
+    },
+    "fastapi": {
+      "category": "Backend",
+      "aliases": [
+        "fastapi",
+        "fast api"
+      ]
+    },
+    "flask": {
+      "category": "Backend",
+      "aliases": [
+        "flask"
+      ]
+    },
+    "gcp": {
+      "category": "Cloud",
+      "aliases": [
+        "gcp",
+        "google cloud platform"
+      ]
+    },
+    "generative-ai": {
+      "category": "AI/ML",
+      "aliases": [
+        "generative ai",
+        "gen ai",
+        "genai"
+      ]
+    },
+    "git": {
+      "category": "DevOps",
+      "aliases": [
+        "git",
+        "git scm"
+      ]
+    },
+    "github-actions": {
+      "category": "DevOps",
+      "aliases": [
+        "github actions",
+        "github-actions"
+      ]
+    },
+    "go": {
+      "category": "Backend",
+      "aliases": [
+        "go",
+        "golang",
+        "go lang"
+      ]
+    },
+    "grafana": {
+      "category": "DevOps",
+      "aliases": [
+        "grafana"
+      ]
+    },
+    "graphql": {
+      "category": "Backend",
+      "aliases": [
+        "graphql",
+        "graph ql"
+      ]
+    },
+    "grpc": {
+      "category": "Backend",
+      "aliases": [
+        "grpc",
+        "g rpc"
+      ]
+    },
+    "hadoop": {
+      "category": "Data",
+      "aliases": [
+        "hadoop"
+      ]
+    },
+    "html": {
+      "category": "Frontend",
+      "aliases": [
+        "html",
+        "html5"
+      ]
+    },
+    "huggingface-transformers": {
+      "category": "AI/ML",
+      "aliases": [
+        "hugging face transformers",
+        "huggingface transformers",
+        "transformers"
+      ]
+    },
+    "java": {
+      "category": "Backend",
+      "aliases": [
+        "java",
+        "java 8",
+        "java 11"
+      ]
+    },
+    "javascript": {
+      "category": "Frontend",
+      "aliases": [
+        "javascript",
+        "js",
+        "ecmascript"
+      ]
+    },
+    "jenkins": {
+      "category": "DevOps",
+      "aliases": [
+        "jenkins"
+      ]
+    },
+    "jupyter": {
+      "category": "Data",
+      "aliases": [
+        "jupyter",
+        "jupyter notebook",
+        "jupyterlab"
+      ]
+    },
+    "kafka": {
+      "category": "Data",
+      "aliases": [
+        "kafka",
+        "apache kafka"
+      ]
+    },
+    "keras": {
+      "category": "AI/ML",
+      "aliases": [
+        "keras"
+      ]
+    },
+    "kotlin": {
+      "category": "Mobile",
+      "aliases": [
+        "kotlin"
+      ]
+    },
+    "kubernetes": {
+      "category": "DevOps",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ]
+    },
+    "langchain": {
+      "category": "AI/ML",
+      "aliases": [
+        "langchain",
+        "lang chain"
+      ]
+    },
+    "lightgbm": {
+      "category": "AI/ML",
+      "aliases": [
+        "lightgbm",
+        "light gbm"
+      ]
+    },
+    "linux": {
+      "category": "DevOps",
+      "aliases": [
+        "linux",
+        "gnu linux"
+      ]
+    },
+    "llm": {
+      "category": "AI/ML",
+      "aliases": [
+        "llm",
+        "large language model",
+        "large language models"
+      ]
+    },
+    "machine-learning": {
+      "category": "AI/ML",
+      "aliases": [
+        "machine learning",
+        "ml"
+      ]
+    },
+    "mlflow": {
+      "category": "AI/ML",
+      "aliases": [
+        "mlflow",
+        "ml flow"
+      ]
+    },
+    "mongodb": {
+      "category": "Database",
+      "aliases": [
+        "mongodb",
+        "mongo db",
+        "mongo"
+      ]
+    },
+    "mysql": {
+      "category": "Database",
+      "aliases": [
+        "mysql",
+        "my sql"
+      ]
+    },
+    "nextjs": {
+      "category": "Frontend",
+      "aliases": [
+        "next.js",
+        "nextjs",
+        "next js"
+      ]
+    },
+    "nginx": {
+      "category": "DevOps",
+      "aliases": [
+        "nginx",
+        "engine x"
+      ]
+    },
+    "nlp": {
+      "category": "AI/ML",
+      "aliases": [
+        "nlp",
+        "natural language processing"
+      ]
+    },
+    "nltk": {
+      "category": "AI/ML",
+      "aliases": [
+        "nltk",
+        "natural language toolkit"
+      ]
+    },
+    "nodejs": {
+      "category": "Backend",
+      "aliases": [
+        "node.js",
+        "nodejs",
+        "node js"
+      ]
+    },
+    "numpy": {
+      "category": "Data",
+      "aliases": [
+        "numpy",
+        "np"
+      ]
+    },
+    "opencv": {
+      "category": "AI/ML",
+      "aliases": [
+        "opencv",
+        "open cv"
+      ]
+    },
+    "pandas": {
+      "category": "Data",
+      "aliases": [
+        "pandas"
+      ]
+    },
+    "php": {
+      "category": "Backend",
+      "aliases": [
+        "php",
+        "php 8"
+      ]
+    },
+    "postgresql": {
+      "category": "Database",
+      "aliases": [
+        "postgres",
+        "postgresql",
+        "psql"
+      ]
+    },
+    "power-bi": {
+      "category": "Data",
+      "aliases": [
+        "power bi",
+        "powerbi"
+      ]
+    },
+    "prometheus": {
+      "category": "DevOps",
+      "aliases": [
+        "prometheus"
+      ]
+    },
+    "prompt-engineering": {
+      "category": "AI/ML",
+      "aliases": [
+        "prompt engineering",
+        "prompt design"
+      ]
+    },
+    "pyspark": {
+      "category": "Data",
+      "aliases": [
+        "pyspark",
+        "py spark"
+      ]
+    },
+    "python": {
+      "category": "Backend",
+      "aliases": [
+        "python",
+        "python3",
+        "py"
+      ]
+    },
+    "pytorch": {
+      "category": "AI/ML",
+      "aliases": [
+        "pytorch",
+        "torch"
+      ]
+    },
+    "r": {
+      "category": "Data",
+      "aliases": [
+        "r",
+        "r language",
+        "rstudio"
+      ]
+    },
+    "react": {
+      "category": "Frontend",
+      "aliases": [
+        "react",
+        "reactjs",
+        "react.js"
+      ]
+    },
+    "redis": {
+      "category": "Database",
+      "aliases": [
+        "redis"
+      ]
+    },
+    "rest-api": {
+      "category": "Backend",
+      "aliases": [
+        "rest api",
+        "restful api",
+        "restful services"
+      ]
+    },
+    "ruby": {
+      "category": "Backend",
+      "aliases": [
+        "ruby",
+        "ruby on rails"
+      ]
+    },
+    "rust": {
+      "category": "Systems",
+      "aliases": [
+        "rust",
+        "rustlang"
+      ]
+    },
+    "scala": {
+      "category": "Backend",
+      "aliases": [
+        "scala"
+      ]
+    },
+    "scikit-learn": {
+      "category": "AI/ML",
+      "aliases": [
+        "scikit-learn",
+        "sklearn",
+        "scikit learn"
+      ]
+    },
+    "scipy": {
+      "category": "Data",
+      "aliases": [
+        "scipy"
+      ]
+    },
+    "snowflake": {
+      "category": "Data",
+      "aliases": [
+        "snowflake"
+      ]
+    },
+    "spacy": {
+      "category": "AI/ML",
+      "aliases": [
+        "spacy",
+        "spaCy"
+      ]
+    },
+    "spring-boot": {
+      "category": "Backend",
+      "aliases": [
+        "spring boot",
+        "spring-boot",
+        "springboot"
+      ]
+    },
+    "sql": {
+      "category": "Data",
+      "aliases": [
+        "sql",
+        "structured query language"
+      ]
+    },
+    "sqlite": {
+      "category": "Database",
+      "aliases": [
+        "sqlite",
+        "sqlite3"
+      ]
+    },
+    "svelte": {
+      "category": "Frontend",
+      "aliases": [
+        "svelte",
+        "sveltekit"
+      ]
+    },
+    "swift": {
+      "category": "Mobile",
+      "aliases": [
+        "swift",
+        "swiftui"
+      ]
+    },
+    "tableau": {
+      "category": "Data",
+      "aliases": [
+        "tableau"
+      ]
+    },
+    "tailwind-css": {
+      "category": "Frontend",
+      "aliases": [
+        "tailwind",
+        "tailwind css",
+        "tailwindcss"
+      ]
+    },
+    "tensorflow": {
+      "category": "AI/ML",
+      "aliases": [
+        "tensorflow",
+        "tensor flow",
+        "tf"
+      ]
+    },
+    "terraform": {
+      "category": "DevOps",
+      "aliases": [
+        "terraform"
+      ]
+    },
+    "typescript": {
+      "category": "Frontend",
+      "aliases": [
+        "typescript",
+        "ts"
+      ]
+    },
+    "vue": {
+      "category": "Frontend",
+      "aliases": [
+        "vue",
+        "vue.js",
+        "vuejs",
+        "vue 3",
+        "vue3"
+      ]
+    },
+    "xgboost": {
+      "category": "AI/ML",
+      "aliases": [
+        "xgboost",
+        "xg boost"
+      ]
+    }
+  }
+}
